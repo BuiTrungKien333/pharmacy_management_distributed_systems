@@ -1,0 +1,31 @@
+# NETWORK SOCKET
+server.port=8888
+server.max_threads=20
+server.use_virtual_threads=true
+server.max_concurrent_sessions=500
+# 0 = infinite read timeout (keep long-lived client sessions alive)
+server.socket.read_timeout_ms=0
+server.socket.keep_alive=true
+server.socket.tcp_no_delay=true
+server.threadpool.queue_size=1000
+
+# POSTGRESQL DATABASE
+db.url=jdbc:postgresql://localhost:5432/pharmacy_db_v1
+db.user=YOUR_DB_USER
+db.password=YOUR_DB_PASSWORD
+
+# JDBC POOL (HikariCP)
+db.pool.max_size=20
+db.pool.min_idle=5
+db.pool.connection_timeout_ms=30000
+db.pool.idle_timeout_ms=600000
+db.pool.max_lifetime_ms=1800000
+
+# EMAIL SENDER (SMTP)
+mail.from=your-email@example.com
+mail.smtp.host=smtp.gmail.com
+mail.smtp.port=587
+mail.user=your-email@example.com
+mail.password=YOUR_SMTP_APP_PASSWORD
+mail.smtp.starttls.enable=true
+mail.smtp.auth=true

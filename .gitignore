@@ -1,14 +1,18 @@
+### Maven / Java ###
 target/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+out/
+*.class
+*.log
 .kotlin
 
 ### IntelliJ IDEA ###
-.idea/modules.xml
-.idea/jarRepositories.xml
-.idea/compiler.xml
-.idea/libraries/
+.idea/
 *.iws
 *.iml
 *.ipr
@@ -18,7 +22,7 @@ target/
 .classpath
 .factorypath
 .project
-.settings
+.settings/
 .springBeans
 .sts4-cache
 
@@ -28,26 +32,18 @@ target/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
 ### VS Code ###
 .vscode/
 
-### Mac OS ###
+### OS & Tooling ###
 .DS_Store
+Thumbs.db
+.archify/
 
-### Maven / Java common artifacts ###
-*.log
-*.class
-out/
-
-### Module-specific sensitive config ###
-# Ignore runtime/local config for client module
-pharmacy-client/src/main/resources/application.properties
-pharmacy-server/src/main/resources/application.properties
-
-# Keep a template config in repo if you create one later
-!pharmacy-client/src/main/resources/application.properties.example
-!pharmacy-server/src/main/resources/application.properties.example
+### Sensitive Local Config & Secrets ###
+**/application.properties
+!**/application.properties.example
+.env
+.env.*
+!.env.example
